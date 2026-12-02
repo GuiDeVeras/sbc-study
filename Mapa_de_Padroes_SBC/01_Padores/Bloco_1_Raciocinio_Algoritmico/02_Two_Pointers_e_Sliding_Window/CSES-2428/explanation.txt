@@ -1,0 +1,9 @@
+The problem requires the number of subarrays that have at most k distinc values
+
+The techniques used was slinding windown and R - L + 1 (formula to calculate the number of subarrays between the interval)
+
+I use two pointer, L and R, to control the slinding windown and a map with (element, quantity) to control the frequency the number appeared. 
+
+First I insert the element in the map (element, 0), than I look the size of the map, if it's > k, I loop until the map is with size k, increasing L and removing -1 from map[vector[L]]. If the quantity reaches 0, it's removed from the map; After it I increase the quantity of the map[vector[R]], increase the cont with the formula and increase R;
+
+Else, I just increase the quantity of map[vector[R]], increase the cont with the formula and increase R;

@@ -1,0 +1,9 @@
+O exercício pede que eu ache a quantidade total de subvetores que possam ser formados com elementos distintos.
+
+As técnicas utilizas são slinding windown e R - L + 1 (cálculo de subarrays possíveis entre L e R);
+
+Eu percorro o vetor com dois ponteiros, o L e o R, e vou implementando os números num map dessa maneira: (número, indice que aparece), até L e R serem menores que a quantidade do vetor. 
+
+Se o número que eu estou implementando tiver uma posição maior que o L e ele já estiver no map, então eu pulo com o L até o map[R] + 1, faço map[R] = R, uso uma fórmula que equivale a quantidade de subarrays que consigo formar com a quantidade de algaristmos R - L + 1 e incremento R
+
+Caso contrário, eu faço map[R] = R, somo a um contador aquela formula e incremento R
