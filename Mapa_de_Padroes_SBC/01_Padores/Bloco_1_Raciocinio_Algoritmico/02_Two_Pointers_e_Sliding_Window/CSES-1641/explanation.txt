@@ -1,0 +1,9 @@
+The exercise task is to find three values (distinct positions) whose sum is x
+
+The techinque used was two pointers
+
+First, you make a vector<pair<long long,int>> to save the value and the original position. Affter you sort it.
+
+With a loop in the vector, you fix a number "i" and with the two pointers search at the interval "i+1" and "n-1".
+
+It follow the same logic of two sum
